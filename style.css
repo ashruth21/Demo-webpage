@@ -1,0 +1,168 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    width: 100%;
+    height: 20vh;
+}
+
+.nav1{
+
+    display: flex;
+    justify-content: center;
+    background-color: rgb(53, 8, 105);
+    color: white;
+}
+.nav2{
+    display: flex;
+    justify-content: space-between;
+   
+    top: 0px;
+    z-index: 2;
+}
+.nav2 .logo{
+    width: 20%;
+    height: 15vh;
+    background-color: rgb(211, 223, 219);
+}
+.nav2 .menu{
+    width: 80%;
+    background-color: rgb(211, 223, 219);
+}
+.logo{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.logo img{
+    width: 60%;
+    
+}
+.menu{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 5px;
+    
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+}
+.menu button{
+    font-size: 23px;
+}
+.bnr{
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bnr img{
+    width: 100%;
+    height: 80vh;
+}
+.bnrcon1{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.bnrcon1 h1{
+    font-size: 50px;
+    color: white;
+}
+.bnrcon1 h3{
+    font-size: 30px;
+    color: white;
+}
+.bnrcon1 button{
+    width: 230px;
+    font-size: 20px;
+    border: 2px double rgb(255, 255, 255);
+    background-color: rgb(60, 15, 105);
+    color: white;
+    padding: 10px;
+   
+}
+.bnrcon1 button:hover{
+    background-color: white;
+    color: rgb(37, 19, 116);
+}
+.con{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 90px;
+}
+.con .con1,.con2{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.con .con1 h1{
+    color: rgb(60, 15, 105);
+    padding: 20px;
+}
+.con .con1 button{
+    font-size: 20px;
+    padding: 5px;
+}
+.con1 button:hover{
+    background-color: rgb(60, 15, 105);
+    color: white;
+}
+.con .con2 h1{
+    color: rgb(60, 15, 105);
+    padding: 20px;
+}
+.con .con2 button{
+    font-size: 20px;
+    padding: 5px;
+}
+.con2 button:hover{
+    background-color: rgb(60, 15, 105);
+    color: white;
+}
+.foot{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(60, 15, 105);
+}
+.foot1{
+    color: white;
+    padding-left: 25px;
+    font-size: 20px;
+}
+.foot2{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    font-size: 18px;
+    padding: 25px;
+}
+.foot2 button{
+    background-color: rgb(60, 15, 105);
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+    border: 2px solid white;
+}
+.foot2 a{
+    text-decoration: none;
+    color: white;
+}
+.foot2 button:hover{
+    background-color: white;
+    color: rgb(60, 15, 105);
+
+}
